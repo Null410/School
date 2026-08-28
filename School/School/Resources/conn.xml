@@ -1,0 +1,6 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<connection>
+	<server>localhost</server>
+	<port>5433</port>
+	<database>school</database>
+</connection>
